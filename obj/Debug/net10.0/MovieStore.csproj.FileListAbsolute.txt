@@ -1,0 +1,14 @@
+C:\Users\dell\source\repos\MovieStore\MovieStore\bin\Debug\net10.0\MovieStore.exe
+C:\Users\dell\source\repos\MovieStore\MovieStore\bin\Debug\net10.0\MovieStore.deps.json
+C:\Users\dell\source\repos\MovieStore\MovieStore\bin\Debug\net10.0\MovieStore.runtimeconfig.json
+C:\Users\dell\source\repos\MovieStore\MovieStore\bin\Debug\net10.0\MovieStore.dll
+C:\Users\dell\source\repos\MovieStore\MovieStore\bin\Debug\net10.0\MovieStore.pdb
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\MovieStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\MovieStore.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\MovieStore.AssemblyInfo.cs
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\MovieStore.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\MovieStore.dll
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\refint\MovieStore.dll
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\MovieStore.pdb
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\MovieStore.genruntimeconfig.cache
+C:\Users\dell\source\repos\MovieStore\MovieStore\obj\Debug\net10.0\ref\MovieStore.dll
